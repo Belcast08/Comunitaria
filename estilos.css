@@ -1,0 +1,183 @@
+/* === GENERAL === */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* === PORTADA (index) === */
+.portada {
+    height: 100vh;
+    background-image: url('Imagen/fondo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.marco-portada {
+    border: 6px solid black;
+    height: 90%;
+    width: 90%;
+    margin: auto;
+    margin-top: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portada-contenido {
+    text-align: center;
+}
+
+.titulo-portada {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+    margin-bottom: 40px;
+}
+
+/* BOTONES GENERALES */
+.btn-entrar {
+    padding: 15px 35px;
+    background-color: #6F4E37;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-entrar:hover {
+    background-color: #55321c;
+}
+
+/* === INICIO === */
+.inicio-body {
+    background-color: #f0e4ca; /* beige elegante */
+    height: 100vh;
+}
+
+.logo-esquina {
+    position: absolute;
+    width: 120px;
+    left: 20px;
+    top: 20px;
+}
+
+.marco-inicio {
+    background-color: white;
+    width: 60%;
+    margin: auto;
+    margin-top: 5%;
+    padding: 40px;
+    border: 5px solid black;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.titulo-escuela {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.titulo-proyecto {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* === INDICE === */
+.marco-indice {
+    width: 60%;
+    margin: auto;
+    margin-top: 5%;
+    padding: 40px;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.titulo-indice {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.btn-indice {
+    display: block;
+    width: 60%;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: #6F4E37;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-indice:hover {
+    background-color: #5c3c25;
+    transform: scale(1.05);
+}
+
+/* === MARCO GENERAL PARA TODAS LAS PÁGINAS === */
+
+.pagina {
+    width: 80%;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border: 6px solid #333;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Párrafos justificados */
+.pagina p {
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Líneas con diferentes colores (no repetidos) */
+.linea1 { border-bottom: 5px solid #FF5733; margin: 20px 0; }
+.linea2 { border-bottom: 5px solid #2980B9; margin: 20px 0; }
+.linea3 { border-bottom: 5px solid #8E44AD; margin: 20px 0; }
+.linea4 { border-bottom: 5px solid #27AE60; margin: 20px 0; }
+.linea5 { border-bottom: 5px solid #D68910; margin: 20px 0; }
+
+/* === BOTÓN DE REGRESO === */
+.btn-regresar {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #6F4E37;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    margin-top: 30px;
+}
+
+.btn-regresar:hover {
+    background: #493222;
+    transform: scale(1.05);
+}
+
+/* TABLAS (por si acaso) */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table, td, th {
+    border: 2px solid #444;
+    padding: 10px;
+}
+
+/* FORMULARIO */
+input, textarea, select {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
